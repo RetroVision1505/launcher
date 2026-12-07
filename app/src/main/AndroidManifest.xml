@@ -22,6 +22,6 @@
             android:name=".GameActivity"
             android:exported="false"
             android:screenOrientation="sensorLandscape"
-            android:configChanges="orientation|screenSize|keyboardHidden|gamepad" />
+            android:configChanges="orientation|screenSize|keyboardHidden|keyboard" />
     </application>
 </manifest>
